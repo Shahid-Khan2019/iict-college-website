@@ -1,0 +1,80 @@
+body{
+    image-orientation: from-image;
+    height: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'poppins',sans-serif;
+}
+
+
+/*-----Section-Heading----- */
+.section-heading{
+    color: black;
+    padding: 10px;
+    font-size: 30px;
+}
+/*-----Navbar-----*/
+
+
+nav .navbar-brand{
+    color: var(--bs-orange)!important;
+}
+
+/*-----Carousal-----*/
+
+.carousel-inner .carousel-item{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.carousel-inner .carousel-item::before{
+    content: '';
+    background-color: rgba(12, 11, 10, 0.5);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+.carousel-inner .carousel-caption{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    top: 40%;
+    left: 0;
+    right: 0;
+}
+
+.carousel-inner .carousel-caption span{
+    color: burlywood;
+}
+
+.carousel-inner .carousel-caption h2{
+    color: #ffff;
+    font-size: 42px;
+    font-weight: 600;
+    width: 80%;
+    margin: 0px auto 10px auto;
+}
+.carousel-inner .carousel-caption p{
+    font-size: 25px;
+    width: 100px;
+    margin: 15px auto 0px auto;
+}
+
+
+/*-----Courses-----*/
+.course .box{
+    padding: 10px 10px;
+    box-shadow: 0px 20px 15px rgba(0, 0, 0, 1);
+}
+
+.course .box img{
+    padding: 10px 10px;
+    box-shadow: 0px 20px 15px rgba(0, 0, 0, 1);
+}
